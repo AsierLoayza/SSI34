@@ -1,0 +1,1 @@
+FLAG{prueba_local}
